@@ -1,0 +1,80 @@
+[
+    {
+      "testName": "Positive Flow",
+      "vehicle": {
+        "year": "2026",
+        "brand": "Chevrolet",
+        "model": "Equinox",
+        "trim": "LS",
+        "type": "Sedan"
+      },
+      "dealer": {
+        "city": "Mexico",
+        "state": "AL",
+        "zip": "12345"
+      },
+      "personalInfo": {
+        "firstName": "Dhruv",
+        "lastName": "Gupta",
+        "email": "dhruv@example.com",
+        "confirmEmail": "dhruv@example.com",
+        "phone": "9673994567",
+        "dob": "01-Jan-1988",
+        "ssn": "023456789"
+      },
+      "residence": {
+        "type": "Own / No Mortgage",
+        "street": "Royal Imperio",
+        "unit": "C-103",
+        "zip": "12345",
+        "city": "Pune",
+        "monthly": "95000.00",
+        "timeAtAddress": "2 to 3 Years"
+      },
+      "income": {
+        "title": "QA Manager",
+        "employer": "GMF Financial",
+        "employerPhone": "9967399453",
+        "monthly": "100000.00"
+      }
+        },
+    {
+      "testName": "Negative Flow - Invalid Zip",
+      "vehicle": {
+        "year": "2026",
+        "brand": "Chevrolet",
+        "model": "Equinox",
+        "trim": "LS",
+        "type": "Sedan"
+      },
+      "dealer": {
+        "city": "Pune",
+        "state": "AL",
+        "zip": "123"
+      },
+      "personalInfo": {
+        "firstName": "Vihan",
+        "lastName": "Agarwal",
+        "email": "vihanflow@example.com",
+        "confirmEmail": "vihan@example.com",
+        "phone": "9673994567",
+        "dob": "01-Jan-1989",
+        "ssn": "0234567861"
+      },
+      "residence": {
+        "type": "Own / No Mortgage",
+        "street": "Royal Imperio",
+        "unit": "C-203",
+        "zip": "123456789",
+        "city": "Pune",
+        "monthly": "105000.00",
+        "timeAtAddress": "2 to 3 Years"
+      },
+      "income": {
+        "title": "Sr. QA Manager",
+        "employer": "GMF Financial motors",
+        "employerPhone": "9967399453",
+        "monthly": "100000.00"
+      }
+      }
+  ]

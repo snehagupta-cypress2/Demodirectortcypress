@@ -1,0 +1,24 @@
+{
+  "name": "cypress-gmf",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "^c"
+  ],
+  "author": "^C",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@testing-library/cypress": "^10.1.0",
+    "@types/chai": "^5.2.2",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.5.2",
+    "cypress": "^15.3.0",
+    "cypress-shadow-dom": "^1.4.1",
+    "cypress-xpath": "^2.0.1",
+    "typescript": "^5.9.2"
+  }
+}

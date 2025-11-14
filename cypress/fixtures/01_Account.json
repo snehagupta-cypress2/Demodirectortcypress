@@ -1,0 +1,30 @@
+[
+    {
+      "AccountName": "Acme Corp New2",
+      "Phone": "1234567890",
+      "AccountNumber": "Acc001",
+      "Website": "www.acme.com",
+      "Contacts": [
+        {
+          "FirstName": "mayank2",
+          "LastName": "Doe1",
+          "Phone": "9876543210",
+          "Email": "john.doe@acme.com"
+        }
+      ]
+    },
+    {
+      "AccountName": "Global Tech New1",
+      "Phone": "5555555555",
+      "AccountNumber": "Acc002",
+      "Website": "www.globaltech.com",
+      "Contacts": [
+        {
+          "FirstName": "sneha",
+          "LastName": "Smith",
+          "Phone": "9998887777",
+          "Email": "alice.smith@globaltech.com"
+        }
+      ]
+    }
+  ]
